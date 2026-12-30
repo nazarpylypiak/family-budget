@@ -1,0 +1,11 @@
+{
+  "name": "family-budget",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Fullstack family budget app — shared household finances, categorized transactions, and per-category monthly budgets.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.10",
+  "volta": {
+    "node": "24.24.0"
+  }
+}
